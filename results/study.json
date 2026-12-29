@@ -1,0 +1,1355 @@
+{
+ "sessions": 200,
+ "defaults": {
+  "stations": 15,
+  "spread_deg": 40,
+  "pixel_noise": 0.3,
+  "robot_rotation": 0.02,
+  "robot_translation": 5e-05
+ },
+ "by_stations": {
+  "3": {
+   "Tsai-Lenz": {
+    "rotation_deg": 0.2364096641552135,
+    "translation_mm": 2.292098156861198,
+    "rotation_deg_90": 0.7303117476349864,
+    "translation_mm_90": 6.6224859485269265,
+    "smallest": 0.010005534849524126,
+    "largest": 2.8143573870164564
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.2364854525179681,
+    "translation_mm": 2.288612801173885,
+    "rotation_deg_90": 0.7298871990119109,
+    "translation_mm_90": 6.675271582056659,
+    "smallest": 0.008379297018655373,
+    "largest": 2.8272796574700823
+   },
+   "Kronecker": {
+    "rotation_deg": 0.23642964006581543,
+    "translation_mm": 2.2889229648238176,
+    "rotation_deg_90": 0.7303823680208439,
+    "translation_mm_90": 6.676738577359638,
+    "smallest": 0.008504124550249431,
+    "largest": 2.829031194427
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.6517287664246797,
+    "translation_mm": 0.6517287664246797,
+    "rotation_deg_90": 0.846838399890725,
+    "translation_mm_90": 0.846838399890725,
+    "smallest": 0.053514016202276665,
+    "largest": 0.9758543623003438
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.2911437449046529,
+    "translation_mm": 1.6472749244047127,
+    "rotation_deg_90": 0.9630429864995608,
+    "translation_mm_90": 5.389891760577287,
+    "smallest": 0.025648904754041482,
+    "largest": 3.02329704637346
+   },
+   "pixel error left": {
+    "rotation_deg": 0.3098183011239517,
+    "translation_mm": 0.3098183011239517,
+    "rotation_deg_90": 0.36916636270946335,
+    "translation_mm_90": 0.36916636270946335,
+    "smallest": 0.2578739741521662,
+    "largest": 0.6379326655741243
+   }
+  },
+  "4": {
+   "Tsai-Lenz": {
+    "rotation_deg": 0.15600487206532265,
+    "translation_mm": 1.4106614500094874,
+    "rotation_deg_90": 0.4081416482405243,
+    "translation_mm_90": 3.6840745992361508,
+    "smallest": 0.022620104386738987,
+    "largest": 2.221547112004369
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.15740265183360763,
+    "translation_mm": 1.4117316144886378,
+    "rotation_deg_90": 0.41079409316822635,
+    "translation_mm_90": 3.6860410568916753,
+    "smallest": 0.021915979254373,
+    "largest": 2.2205474226947413
+   },
+   "Kronecker": {
+    "rotation_deg": 0.15696952316357043,
+    "translation_mm": 1.4142444134251635,
+    "rotation_deg_90": 0.4109381306655334,
+    "translation_mm_90": 3.685274988082076,
+    "smallest": 0.0223914514595684,
+    "largest": 2.220682172224444
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.6865331143178821,
+    "translation_mm": 0.6865331143178821,
+    "rotation_deg_90": 0.8592892450395848,
+    "translation_mm_90": 0.8592892450395848,
+    "smallest": 0.17631631192013916,
+    "largest": 0.9776303292328277
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.3333487391241736,
+    "translation_mm": 1.451850805752621,
+    "rotation_deg_90": 0.7784867405437166,
+    "translation_mm_90": 3.359672890765522,
+    "smallest": 0.04776448957407843,
+    "largest": 2.0811467708673344
+   },
+   "pixel error left": {
+    "rotation_deg": 0.35227332764839925,
+    "translation_mm": 0.35227332764839925,
+    "rotation_deg_90": 0.47020055693106527,
+    "translation_mm_90": 0.47020055693106527,
+    "smallest": 0.2760887863489104,
+    "largest": 0.7267272633357852
+   }
+  },
+  "6": {
+   "Tsai-Lenz": {
+    "rotation_deg": 0.1127518642571105,
+    "translation_mm": 1.0462703198536214,
+    "rotation_deg_90": 0.21776489022921447,
+    "translation_mm_90": 1.9820670810924863,
+    "smallest": 0.014261841072692715,
+    "largest": 1.27565562528005
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.11166864168361643,
+    "translation_mm": 1.039471852486205,
+    "rotation_deg_90": 0.21900402225885587,
+    "translation_mm_90": 1.9764336553277528,
+    "smallest": 0.013709329136724605,
+    "largest": 1.2731990669891011
+   },
+   "Kronecker": {
+    "rotation_deg": 0.11237552469265524,
+    "translation_mm": 1.0403882305409424,
+    "rotation_deg_90": 0.21952940059299858,
+    "translation_mm_90": 1.976266541173893,
+    "smallest": 0.014074118068324626,
+    "largest": 1.273890573230258
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.7664019127583028,
+    "translation_mm": 0.7664019127583028,
+    "rotation_deg_90": 0.9055833910774064,
+    "translation_mm_90": 0.9055833910774064,
+    "smallest": 0.38793966121136503,
+    "largest": 0.9684434965694795
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.25803699217295395,
+    "translation_mm": 1.0412032790223562,
+    "rotation_deg_90": 0.5451377835754233,
+    "translation_mm_90": 2.034569733695568,
+    "smallest": 0.034073557090693755,
+    "largest": 0.9355035316585274
+   },
+   "pixel error left": {
+    "rotation_deg": 0.45802086298889594,
+    "translation_mm": 0.45802086298889594,
+    "rotation_deg_90": 0.5815752733617227,
+    "translation_mm_90": 0.5815752733617227,
+    "smallest": 0.31772083603059403,
+    "largest": 0.8419021943776771
+   }
+  },
+  "10": {
+   "Tsai-Lenz": {
+    "rotation_deg": 0.07595491223439121,
+    "translation_mm": 0.7616383777053224,
+    "rotation_deg_90": 0.14558423241674825,
+    "translation_mm_90": 1.3230363198494675,
+    "smallest": 0.015716869728996045,
+    "largest": 0.37837438814311325
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.0757175467869394,
+    "translation_mm": 0.7587220998739106,
+    "rotation_deg_90": 0.14438599550114747,
+    "translation_mm_90": 1.3233371083508916,
+    "smallest": 0.017480958941007887,
+    "largest": 0.3752754604972409
+   },
+   "Kronecker": {
+    "rotation_deg": 0.07592075999583041,
+    "translation_mm": 0.7622295608703398,
+    "rotation_deg_90": 0.14475890785564302,
+    "translation_mm_90": 1.3223699056088154,
+    "smallest": 0.017671374053570162,
+    "largest": 0.3771917188053468
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.80771472131192,
+    "translation_mm": 0.80771472131192,
+    "rotation_deg_90": 0.9070552461283911,
+    "translation_mm_90": 0.9070552461283911,
+    "smallest": 0.5273165565769388,
+    "largest": 0.9919250646171839
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.17358623629988737,
+    "translation_mm": 0.7106672027533669,
+    "rotation_deg_90": 0.3761936320145638,
+    "translation_mm_90": 1.2460181292005894,
+    "smallest": 0.02566946246243018,
+    "largest": 0.5962012140612714
+   },
+   "pixel error left": {
+    "rotation_deg": 0.5490211551699091,
+    "translation_mm": 0.5490211551699091,
+    "rotation_deg_90": 0.650207750296201,
+    "translation_mm_90": 0.650207750296201,
+    "smallest": 0.38037073987731934,
+    "largest": 0.8598665204495894
+   }
+  },
+  "15": {
+   "Tsai-Lenz": {
+    "rotation_deg": 0.060056060369978084,
+    "translation_mm": 0.5480720982328398,
+    "rotation_deg_90": 0.11634656156486588,
+    "translation_mm_90": 1.0123621423675264,
+    "smallest": 0.010948992583474164,
+    "largest": 0.20480570699030373
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.06088340903350248,
+    "translation_mm": 0.5481418303804889,
+    "rotation_deg_90": 0.1169479731994065,
+    "translation_mm_90": 1.0150525536187043,
+    "smallest": 0.009468053599083301,
+    "largest": 0.20351130855567168
+   },
+   "Kronecker": {
+    "rotation_deg": 0.06046299143629931,
+    "translation_mm": 0.5480882357917524,
+    "rotation_deg_90": 0.11605377007116413,
+    "translation_mm_90": 1.011635218647906,
+    "smallest": 0.009668480317918695,
+    "largest": 0.20404932428014877
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.8167054369200659,
+    "translation_mm": 0.8167054369200659,
+    "rotation_deg_90": 0.921717676638998,
+    "translation_mm_90": 0.921717676638998,
+    "smallest": 0.5732049860422755,
+    "largest": 0.9962890432293546
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.13372252552242703,
+    "translation_mm": 0.5182648911077457,
+    "rotation_deg_90": 0.28907791759454776,
+    "translation_mm_90": 0.8497508758213281,
+    "smallest": 0.033547993321675115,
+    "largest": 0.572071732277303
+   },
+   "pixel error left": {
+    "rotation_deg": 0.5901831038807367,
+    "translation_mm": 0.5901831038807367,
+    "rotation_deg_90": 0.690389557448348,
+    "translation_mm_90": 0.690389557448348,
+    "smallest": 0.40452327069609273,
+    "largest": 0.8025757655825653
+   }
+  },
+  "25": {
+   "Tsai-Lenz": {
+    "rotation_deg": 0.04639964617756961,
+    "translation_mm": 0.4215946559427829,
+    "rotation_deg_90": 0.07858392046108541,
+    "translation_mm_90": 0.7425509238852985,
+    "smallest": 0.008928249633560299,
+    "largest": 0.11089085293834769
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.04696363004790463,
+    "translation_mm": 0.4198502760488353,
+    "rotation_deg_90": 0.0774931601266742,
+    "translation_mm_90": 0.7382943719211588,
+    "smallest": 0.009165512035793497,
+    "largest": 0.11032610736728111
+   },
+   "Kronecker": {
+    "rotation_deg": 0.046371194555409376,
+    "translation_mm": 0.42193549388575136,
+    "rotation_deg_90": 0.07849095070563128,
+    "translation_mm_90": 0.7399053045594511,
+    "smallest": 0.009169430804858379,
+    "largest": 0.11043301931896732
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.8377114497370755,
+    "translation_mm": 0.8377114497370755,
+    "rotation_deg_90": 0.9176265577893918,
+    "translation_mm_90": 0.9176265577893918,
+    "smallest": 0.6290812538762689,
+    "largest": 0.9857499989538868
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.09307344663092386,
+    "translation_mm": 0.3479410858751133,
+    "rotation_deg_90": 0.1990664369070829,
+    "translation_mm_90": 0.5977734901059589,
+    "smallest": 0.011937038818855843,
+    "largest": 0.330153925206401
+   },
+   "pixel error left": {
+    "rotation_deg": 0.6260029828348647,
+    "translation_mm": 0.6260029828348647,
+    "rotation_deg_90": 0.7027378909132902,
+    "translation_mm_90": 0.7027378909132902,
+    "smallest": 0.493111263289121,
+    "largest": 0.7859583381975617
+   }
+  },
+  "40": {
+   "Tsai-Lenz": {
+    "rotation_deg": 0.03740114319323135,
+    "translation_mm": 0.3430416924449712,
+    "rotation_deg_90": 0.059732486812202196,
+    "translation_mm_90": 0.5702343236742198,
+    "smallest": 0.007516441553252596,
+    "largest": 0.09070944371096351
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.037298790320013195,
+    "translation_mm": 0.3442506727727711,
+    "rotation_deg_90": 0.05975573606889838,
+    "translation_mm_90": 0.5691414840279407,
+    "smallest": 0.007287345431357225,
+    "largest": 0.09069496927693947
+   },
+   "Kronecker": {
+    "rotation_deg": 0.0375372494512097,
+    "translation_mm": 0.34383350909583327,
+    "rotation_deg_90": 0.060351405855453025,
+    "translation_mm_90": 0.5692170893838239,
+    "smallest": 0.007565455073818424,
+    "largest": 0.09105120178823081
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.8382381742939307,
+    "translation_mm": 0.8382381742939307,
+    "rotation_deg_90": 0.9064626027543178,
+    "translation_mm_90": 0.9064626027543178,
+    "smallest": 0.716161519141448,
+    "largest": 0.9712199064050971
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.06897002342619576,
+    "translation_mm": 0.2766427361590633,
+    "rotation_deg_90": 0.16951208559306732,
+    "translation_mm_90": 0.5158938149829742,
+    "smallest": 0.011457863224846513,
+    "largest": 0.24982471889847838
+   },
+   "pixel error left": {
+    "rotation_deg": 0.6471124211724473,
+    "translation_mm": 0.6471124211724473,
+    "rotation_deg_90": 0.7062573084475889,
+    "translation_mm_90": 0.7062573084475889,
+    "smallest": 0.5290330071575561,
+    "largest": 0.8157688828452111
+   }
+  }
+ },
+ "by_spread": {
+  "5": {
+   "Tsai-Lenz": {
+    "rotation_deg": 0.7824487470443794,
+    "translation_mm": 8.263041091719764,
+    "rotation_deg_90": 1.235468135228465,
+    "translation_mm_90": 13.536186597772673,
+    "smallest": 0.08981314881510517,
+    "largest": 2.7704933919293238
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.7845595877079778,
+    "translation_mm": 8.289190556620497,
+    "rotation_deg_90": 1.244005289289174,
+    "translation_mm_90": 13.572270166488845,
+    "smallest": 0.09806456476515608,
+    "largest": 2.7725200728033412
+   },
+   "Kronecker": {
+    "rotation_deg": 0.7843849600609965,
+    "translation_mm": 8.288708198916432,
+    "rotation_deg_90": 1.2438797177509027,
+    "translation_mm_90": 13.572324456868357,
+    "smallest": 0.09810326286871623,
+    "largest": 2.7723720227036432
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.7998289972663465,
+    "translation_mm": 0.7998289972663465,
+    "rotation_deg_90": 0.9100468142274738,
+    "translation_mm_90": 0.9100468142274738,
+    "smallest": 0.5824854156494268,
+    "largest": 0.966197111255564
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.17520167503325187,
+    "translation_mm": 1.7165562840349455,
+    "rotation_deg_90": 0.3613239204228372,
+    "translation_mm_90": 3.0038764870707264,
+    "smallest": 0.011332731874366361,
+    "largest": 0.8900063692738269
+   },
+   "pixel error left": {
+    "rotation_deg": 0.5928408829984516,
+    "translation_mm": 0.5928408829984516,
+    "rotation_deg_90": 0.6939309020929872,
+    "translation_mm_90": 0.6939309020929872,
+    "smallest": 0.44775398460167903,
+    "largest": 0.7951434911322067
+   }
+  },
+  "10": {
+   "Tsai-Lenz": {
+    "rotation_deg": 0.3486337774577047,
+    "translation_mm": 3.633308736043931,
+    "rotation_deg_90": 0.5909679246154239,
+    "translation_mm_90": 6.147843039918228,
+    "smallest": 0.06344003922058525,
+    "largest": 1.2144817910112868
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.34998886037183624,
+    "translation_mm": 3.6319893212725143,
+    "rotation_deg_90": 0.5912187058358075,
+    "translation_mm_90": 6.14746709954515,
+    "smallest": 0.06248019737096945,
+    "largest": 1.2143062844308719
+   },
+   "Kronecker": {
+    "rotation_deg": 0.3498633163219377,
+    "translation_mm": 3.6313667522399062,
+    "rotation_deg_90": 0.5908193037436735,
+    "translation_mm_90": 6.147246159490099,
+    "smallest": 0.062419755749429054,
+    "largest": 1.2146023658802712
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.8013760451415632,
+    "translation_mm": 0.8013760451415632,
+    "rotation_deg_90": 0.9107234902742801,
+    "translation_mm_90": 0.9107234902742801,
+    "smallest": 0.580745013640917,
+    "largest": 0.9668241621933542
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.17300877519202096,
+    "translation_mm": 0.9889717210242633,
+    "rotation_deg_90": 0.35849416997150324,
+    "translation_mm_90": 1.6081385808838016,
+    "smallest": 0.01216263724763503,
+    "largest": 0.889070397912579
+   },
+   "pixel error left": {
+    "rotation_deg": 0.592976551333285,
+    "translation_mm": 0.592976551333285,
+    "rotation_deg_90": 0.6941167710991915,
+    "translation_mm_90": 0.6941167710991915,
+    "smallest": 0.4474085235370872,
+    "largest": 0.792730619026274
+   }
+  },
+  "20": {
+   "Tsai-Lenz": {
+    "rotation_deg": 0.15212317867722847,
+    "translation_mm": 1.435994310961235,
+    "rotation_deg_90": 0.2720430702991706,
+    "translation_mm_90": 2.7469350046760623,
+    "smallest": 0.018964565447642537,
+    "largest": 0.4633042402852492
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.1520726784799315,
+    "translation_mm": 1.4351423094283131,
+    "rotation_deg_90": 0.26913190957329364,
+    "translation_mm_90": 2.7467034151954173,
+    "smallest": 0.0198758809008938,
+    "largest": 0.4636170724337403
+   },
+   "Kronecker": {
+    "rotation_deg": 0.1515693276830298,
+    "translation_mm": 1.43579472537313,
+    "rotation_deg_90": 0.26854833558249575,
+    "translation_mm_90": 2.7467126133064714,
+    "smallest": 0.01998769851255377,
+    "largest": 0.4639546066562027
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.8024930287214016,
+    "translation_mm": 0.8024930287214016,
+    "rotation_deg_90": 0.9092422540759598,
+    "translation_mm_90": 0.9092422540759598,
+    "smallest": 0.5814157554804376,
+    "largest": 0.9826673026714627
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.16248833708562127,
+    "translation_mm": 0.6320328846455163,
+    "rotation_deg_90": 0.3432027908914658,
+    "translation_mm_90": 1.0491963982606816,
+    "smallest": 0.011617640408883075,
+    "largest": 0.8434071850889717
+   },
+   "pixel error left": {
+    "rotation_deg": 0.593534874586356,
+    "translation_mm": 0.593534874586356,
+    "rotation_deg_90": 0.6960003595402013,
+    "translation_mm_90": 0.6960003595402013,
+    "smallest": 0.4480880839477995,
+    "largest": 0.7875328202659118
+   }
+  },
+  "40": {
+   "Tsai-Lenz": {
+    "rotation_deg": 0.0607472132872974,
+    "translation_mm": 0.5280600642305062,
+    "rotation_deg_90": 0.11199826759499101,
+    "translation_mm_90": 0.952842486926913,
+    "smallest": 0.009512573718740898,
+    "largest": 0.15397593029453777
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.06055491746354702,
+    "translation_mm": 0.5272576734251531,
+    "rotation_deg_90": 0.11033165665970211,
+    "translation_mm_90": 0.9507625239362157,
+    "smallest": 0.009683556735104591,
+    "largest": 0.15825610433326634
+   },
+   "Kronecker": {
+    "rotation_deg": 0.06061900733360599,
+    "translation_mm": 0.5287108827778613,
+    "rotation_deg_90": 0.11045673308937272,
+    "translation_mm_90": 0.9526737716865522,
+    "smallest": 0.009557774478352361,
+    "largest": 0.1579474937540251
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.8110783188238001,
+    "translation_mm": 0.8110783188238001,
+    "rotation_deg_90": 0.9176488311565544,
+    "translation_mm_90": 0.9176488311565544,
+    "smallest": 0.5934779830473459,
+    "largest": 0.9870480289142273
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.1225047860720626,
+    "translation_mm": 0.48080112844283474,
+    "rotation_deg_90": 0.27731705092542697,
+    "translation_mm_90": 0.8572609473787267,
+    "smallest": 0.009281898841258135,
+    "largest": 0.5206275587471088
+   },
+   "pixel error left": {
+    "rotation_deg": 0.5967410016378432,
+    "translation_mm": 0.5967410016378432,
+    "rotation_deg_90": 0.6995828332711514,
+    "translation_mm_90": 0.6995828332711514,
+    "smallest": 0.45288894960739795,
+    "largest": 0.7915260483988479
+   }
+  },
+  "60": {
+   "Tsai-Lenz": {
+    "rotation_deg": 0.035641798657112894,
+    "translation_mm": 0.3084164747285266,
+    "rotation_deg_90": 0.06542204906093532,
+    "translation_mm_90": 0.5386936993407698,
+    "smallest": 0.005007296311472297,
+    "largest": 0.10417532724602928
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.034906747102513444,
+    "translation_mm": 0.30618920038786757,
+    "rotation_deg_90": 0.06545893485868604,
+    "translation_mm_90": 0.5364887372876787,
+    "smallest": 0.005638927058820431,
+    "largest": 0.1013520050805868
+   },
+   "Kronecker": {
+    "rotation_deg": 0.03568954630863358,
+    "translation_mm": 0.3076394617352649,
+    "rotation_deg_90": 0.06540638714913874,
+    "translation_mm_90": 0.5383582868852265,
+    "smallest": 0.005001310394833794,
+    "largest": 0.10388508253253048
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.8239247007089263,
+    "translation_mm": 0.8239247007089263,
+    "rotation_deg_90": 0.9279586371753081,
+    "translation_mm_90": 0.9279586371753081,
+    "smallest": 0.6056802331826382,
+    "largest": 0.9835091131803252
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.08335937543097416,
+    "translation_mm": 0.41603946369840816,
+    "rotation_deg_90": 0.17229290787992943,
+    "translation_mm_90": 0.7591517186578215,
+    "smallest": 0.006587998328455578,
+    "largest": 0.2872935280224575
+   },
+   "pixel error left": {
+    "rotation_deg": 0.6041609083405544,
+    "translation_mm": 0.6041609083405544,
+    "rotation_deg_90": 0.701778249042726,
+    "translation_mm_90": 0.701778249042726,
+    "smallest": 0.4276043741407716,
+    "largest": 0.7983846061689099
+   }
+  }
+ },
+ "one_axis": {
+  "tilts about every axis": {
+   "Tsai-Lenz": {
+    "rotation_deg": 0.06524645097832016,
+    "translation_mm": 0.5789259212646397,
+    "rotation_deg_90": 0.11400932017429524,
+    "translation_mm_90": 1.0319441453558653,
+    "smallest": 0.006919722223120612,
+    "largest": 0.24524330678754058
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.06471074334637958,
+    "translation_mm": 0.578442210903668,
+    "rotation_deg_90": 0.11466189103461684,
+    "translation_mm_90": 1.031558565960323,
+    "smallest": 0.006885092877551429,
+    "largest": 0.24352652766133673
+   },
+   "Kronecker": {
+    "rotation_deg": 0.06524709630412004,
+    "translation_mm": 0.5799912051317065,
+    "rotation_deg_90": 0.11345754041856233,
+    "translation_mm_90": 1.0318951020133114,
+    "smallest": 0.006745565390626219,
+    "largest": 0.2451144731597218
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.8265940407298666,
+    "translation_mm": 0.8265940407298666,
+    "rotation_deg_90": 0.9257020995391896,
+    "translation_mm_90": 0.9257020995391896,
+    "smallest": 0.6091533232290681,
+    "largest": 0.9800179827275385
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.1360092728295717,
+    "translation_mm": 0.49116492380527144,
+    "rotation_deg_90": 0.3272108253795597,
+    "translation_mm_90": 0.859707651044306,
+    "smallest": 0.006774202773627154,
+    "largest": 0.7238509983283358
+   },
+   "pixel error left": {
+    "rotation_deg": 0.5980919449748991,
+    "translation_mm": 0.5980919449748991,
+    "rotation_deg_90": 0.7060743888780816,
+    "translation_mm_90": 0.7060743888780816,
+    "smallest": 0.4618862578985831,
+    "largest": 0.8451687954250965
+   }
+  },
+  "tilts about one axis only": {
+   "Tsai-Lenz": {
+    "rotation_deg": 13.047526152695564,
+    "translation_mm": 2793.7819574281402,
+    "rotation_deg_90": 33.85372987523041,
+    "translation_mm_90": 10469.556381262577,
+    "smallest": 0.4337862267483708,
+    "largest": 73.68246989650407
+   },
+   "Park-Martin": {
+    "rotation_deg": 84.84508494327824,
+    "translation_mm": 17893.863123699717,
+    "rotation_deg_90": 158.25502949120357,
+    "translation_mm_90": 60650.188509551015,
+    "smallest": 0.4974340999423163,
+    "largest": 178.99495348441033
+   },
+   "Kronecker": {
+    "rotation_deg": 85.02398175234362,
+    "translation_mm": 17756.010380463347,
+    "rotation_deg_90": 158.11464630434807,
+    "translation_mm_90": 60678.16491713859,
+    "smallest": 0.411179707390543,
+    "largest": 178.5499914329348
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.015784159886460397,
+    "translation_mm": 0.015784159886460397,
+    "rotation_deg_90": 0.05785708531784427,
+    "translation_mm_90": 0.05785708531784427,
+    "smallest": 0.0027324168677587655,
+    "largest": 0.11584378495603476
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.6174671618132339,
+    "translation_mm": 671.6435117659312,
+    "rotation_deg_90": 177.4476952137682,
+    "translation_mm_90": 41554.896058185805,
+    "smallest": 0.01987156138700928,
+    "largest": 179.85003437386064
+   },
+   "pixel error left": {
+    "rotation_deg": 1.4209893496863402,
+    "translation_mm": 1.4209893496863402,
+    "rotation_deg_90": 59.58775761026007,
+    "translation_mm_90": 59.58775761026007,
+    "smallest": 0.469253833370836,
+    "largest": 86.53630593002354
+   }
+  }
+ },
+ "by_noise": {
+  "0.1 px, robot x0.0": {
+   "pixel_noise": 0.1,
+   "robot_scale": 0.0,
+   "Tsai-Lenz": {
+    "rotation_deg": 0.01994453986456626,
+    "translation_mm": 0.19263881630080676,
+    "rotation_deg_90": 0.03580637565292464,
+    "translation_mm_90": 0.37395651758659854,
+    "smallest": 0.002856005454498232,
+    "largest": 0.058975270814992396
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.019630974771804276,
+    "translation_mm": 0.1923122160989435,
+    "rotation_deg_90": 0.035900518079518995,
+    "translation_mm_90": 0.3713077900646379,
+    "smallest": 0.002938363385301724,
+    "largest": 0.05924269890471402
+   },
+   "Kronecker": {
+    "rotation_deg": 0.01979128090612162,
+    "translation_mm": 0.192714638658141,
+    "rotation_deg_90": 0.03598776609133623,
+    "translation_mm_90": 0.3728598650729933,
+    "smallest": 0.002963759596774078,
+    "largest": 0.05901082714082441
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.8328994268733119,
+    "translation_mm": 0.8328994268733119,
+    "rotation_deg_90": 0.9241948259794278,
+    "translation_mm_90": 0.9241948259794278,
+    "smallest": 0.6016021488061949,
+    "largest": 0.997633653109375
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.004469993958167541,
+    "translation_mm": 0.01717650179358423,
+    "rotation_deg_90": 0.008724695088677514,
+    "translation_mm_90": 0.029792783501207627,
+    "smallest": 0.0005964219800575586,
+    "largest": 0.014921930544769603
+   },
+   "pixel error left": {
+    "rotation_deg": 0.09954491020801859,
+    "translation_mm": 0.09954491020801859,
+    "rotation_deg_90": 0.1021523148913734,
+    "translation_mm_90": 0.1021523148913734,
+    "smallest": 0.09192930066234556,
+    "largest": 0.10529183916236283
+   }
+  },
+  "0.1 px, robot x0.25": {
+   "pixel_noise": 0.1,
+   "robot_scale": 0.25,
+   "Tsai-Lenz": {
+    "rotation_deg": 0.020830593900144627,
+    "translation_mm": 0.19439616217596467,
+    "rotation_deg_90": 0.03846708369077302,
+    "translation_mm_90": 0.3708002439746336,
+    "smallest": 0.0038558839158678963,
+    "largest": 0.05884754437181972
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.020681611078823506,
+    "translation_mm": 0.1943308923631435,
+    "rotation_deg_90": 0.03832923224695785,
+    "translation_mm_90": 0.3696433386589646,
+    "smallest": 0.004507412272365895,
+    "largest": 0.059123765499268156
+   },
+   "Kronecker": {
+    "rotation_deg": 0.020749392796828386,
+    "translation_mm": 0.19487090784342997,
+    "rotation_deg_90": 0.03845084315821102,
+    "translation_mm_90": 0.370397775071786,
+    "smallest": 0.0039922869229917415,
+    "largest": 0.05888972656880639
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.8328816477478203,
+    "translation_mm": 0.8328816477478203,
+    "rotation_deg_90": 0.9242199397360371,
+    "translation_mm_90": 0.9242199397360371,
+    "smallest": 0.6015886934344845,
+    "largest": 0.9976675567176623
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.03219458342992242,
+    "translation_mm": 0.13103262170262941,
+    "rotation_deg_90": 0.06885516892295167,
+    "translation_mm_90": 0.22255803506831234,
+    "smallest": 0.002279801382936396,
+    "largest": 0.10935264112084336
+   },
+   "pixel error left": {
+    "rotation_deg": 0.16248880168137328,
+    "translation_mm": 0.16248880168137328,
+    "rotation_deg_90": 0.18736338334596103,
+    "translation_mm_90": 0.18736338334596103,
+    "smallest": 0.12572805303135623,
+    "largest": 0.20165148133420177
+   }
+  },
+  "0.1 px, robot x1.0": {
+   "pixel_noise": 0.1,
+   "robot_scale": 1.0,
+   "Tsai-Lenz": {
+    "rotation_deg": 0.028073918075946343,
+    "translation_mm": 0.20698068842934633,
+    "rotation_deg_90": 0.05116530457489871,
+    "translation_mm_90": 0.39768590859096015,
+    "smallest": 0.0068017261338244655,
+    "largest": 0.07389651943563756
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.028496012105652186,
+    "translation_mm": 0.20751801990192306,
+    "rotation_deg_90": 0.051086848133125785,
+    "translation_mm_90": 0.3984118197485801,
+    "smallest": 0.006787973729307931,
+    "largest": 0.07387931323572365
+   },
+   "Kronecker": {
+    "rotation_deg": 0.028085406805918596,
+    "translation_mm": 0.2074876155137223,
+    "rotation_deg_90": 0.051191045789047505,
+    "translation_mm_90": 0.398380896761078,
+    "smallest": 0.006788020569703116,
+    "largest": 0.07367903975905271
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.8327740715566698,
+    "translation_mm": 0.8327740715566698,
+    "rotation_deg_90": 0.9242951659529898,
+    "translation_mm_90": 0.9242951659529898,
+    "smallest": 0.601548516888215,
+    "largest": 0.9977484625962337
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.12559700306943722,
+    "translation_mm": 0.5152647993525432,
+    "rotation_deg_90": 0.27221901651687275,
+    "translation_mm_90": 0.905396936915403,
+    "smallest": 0.004195666166432929,
+    "largest": 0.4530869872071883
+   },
+   "pixel error left": {
+    "rotation_deg": 0.5174578693888212,
+    "translation_mm": 0.5174578693888212,
+    "rotation_deg_90": 0.6288044518765162,
+    "translation_mm_90": 0.6288044518765162,
+    "smallest": 0.3250610583742627,
+    "largest": 0.7091277585336698
+   }
+  },
+  "0.1 px, robot x4.0": {
+   "pixel_noise": 0.1,
+   "robot_scale": 4.0,
+   "Tsai-Lenz": {
+    "rotation_deg": 0.07767941850781619,
+    "translation_mm": 0.3551248444396557,
+    "rotation_deg_90": 0.12884988606962935,
+    "translation_mm_90": 0.6112016993719201,
+    "smallest": 0.025427259605275674,
+    "largest": 0.20945591503797098
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.07752041483185991,
+    "translation_mm": 0.3555355986208151,
+    "rotation_deg_90": 0.12841314938800938,
+    "translation_mm_90": 0.6136772531235092,
+    "smallest": 0.025529242766199223,
+    "largest": 0.20768313653216636
+   },
+   "Kronecker": {
+    "rotation_deg": 0.07787286517506262,
+    "translation_mm": 0.35345179550964456,
+    "rotation_deg_90": 0.12727998176722466,
+    "translation_mm_90": 0.6103047278751401,
+    "smallest": 0.02532851160051822,
+    "largest": 0.20755984030151323
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.83224680177058,
+    "translation_mm": 0.83224680177058,
+    "rotation_deg_90": 0.9245943409140174,
+    "translation_mm_90": 0.9245943409140174,
+    "smallest": 0.6013906758432659,
+    "largest": 0.997703981453641
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.49706089780211704,
+    "translation_mm": 2.033346955260143,
+    "rotation_deg_90": 1.0772388480323698,
+    "translation_mm_90": 3.5894344751447878,
+    "smallest": 0.019529962073939883,
+    "largest": 1.8434609650318774
+   },
+   "pixel error left": {
+    "rotation_deg": 2.0383497817080896,
+    "translation_mm": 2.0383497817080896,
+    "rotation_deg_90": 2.48000568320267,
+    "translation_mm_90": 2.48000568320267,
+    "smallest": 1.2314662632995375,
+    "largest": 2.809270433623858
+   }
+  },
+  "0.3 px, robot x0.0": {
+   "pixel_noise": 0.3,
+   "robot_scale": 0.0,
+   "Tsai-Lenz": {
+    "rotation_deg": 0.059776727402288496,
+    "translation_mm": 0.57776324345519,
+    "rotation_deg_90": 0.10771091339034125,
+    "translation_mm_90": 1.1238821779502421,
+    "smallest": 0.00873014259035232,
+    "largest": 0.1764656075608347
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.058843017341189616,
+    "translation_mm": 0.576709153493069,
+    "rotation_deg_90": 0.10784562334656403,
+    "translation_mm_90": 1.1180014495923924,
+    "smallest": 0.00901219008116774,
+    "largest": 0.17724466529033994
+   },
+   "Kronecker": {
+    "rotation_deg": 0.059267020585749994,
+    "translation_mm": 0.5779109538829905,
+    "rotation_deg_90": 0.10817799031862382,
+    "translation_mm_90": 1.122547589265502,
+    "smallest": 0.009082136420813652,
+    "largest": 0.17655322576355675
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.8328994268733119,
+    "translation_mm": 0.8328994268733119,
+    "rotation_deg_90": 0.9241948259794278,
+    "translation_mm_90": 0.9241948259794278,
+    "smallest": 0.6016021488061949,
+    "largest": 0.997633653109375
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.013406674640088411,
+    "translation_mm": 0.05153075984207694,
+    "rotation_deg_90": 0.026177613655551733,
+    "translation_mm_90": 0.0893778946567762,
+    "smallest": 0.0017915137808315299,
+    "largest": 0.04477078300796767
+   },
+   "pixel error left": {
+    "rotation_deg": 0.29863472597018786,
+    "translation_mm": 0.29863472597018786,
+    "rotation_deg_90": 0.30645682955668907,
+    "translation_mm_90": 0.30645682955668907,
+    "smallest": 0.27578784903638465,
+    "largest": 0.3158753558414393
+   }
+  },
+  "0.3 px, robot x0.25": {
+   "pixel_noise": 0.3,
+   "robot_scale": 0.25,
+   "Tsai-Lenz": {
+    "rotation_deg": 0.05915241006940064,
+    "translation_mm": 0.572474835637766,
+    "rotation_deg_90": 0.11073125953583816,
+    "translation_mm_90": 1.1198902295842221,
+    "smallest": 0.012981671513562965,
+    "largest": 0.17599623331131606
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.05907527443558075,
+    "translation_mm": 0.5740327632533093,
+    "rotation_deg_90": 0.11003594509923173,
+    "translation_mm_90": 1.1150821958624646,
+    "smallest": 0.012626606487888999,
+    "largest": 0.17678872900020737
+   },
+   "Kronecker": {
+    "rotation_deg": 0.0593791811687165,
+    "translation_mm": 0.5735733112253179,
+    "rotation_deg_90": 0.11048889218829096,
+    "translation_mm_90": 1.1162016809574602,
+    "smallest": 0.012955468173398344,
+    "largest": 0.17609137635947686
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.8328816477478203,
+    "translation_mm": 0.8328816477478203,
+    "rotation_deg_90": 0.9242199397360371,
+    "translation_mm_90": 0.9242199397360371,
+    "smallest": 0.6015886934344845,
+    "largest": 0.9976675567176623
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.033735684213404865,
+    "translation_mm": 0.13245821482253864,
+    "rotation_deg_90": 0.07217653137916775,
+    "translation_mm_90": 0.2363142691855757,
+    "smallest": 0.00530136307079264,
+    "largest": 0.12618596452386113
+   },
+   "pixel error left": {
+    "rotation_deg": 0.3259447863320869,
+    "translation_mm": 0.3259447863320869,
+    "rotation_deg_90": 0.3399209253288776,
+    "translation_mm_90": 0.3399209253288776,
+    "smallest": 0.3023056302860864,
+    "largest": 0.35156695033241003
+   }
+  },
+  "0.3 px, robot x1.0": {
+   "pixel_noise": 0.3,
+   "robot_scale": 1.0,
+   "Tsai-Lenz": {
+    "rotation_deg": 0.06365571378484788,
+    "translation_mm": 0.5910456526240899,
+    "rotation_deg_90": 0.11881830334298334,
+    "translation_mm_90": 1.1051143306585927,
+    "smallest": 0.012899654678380874,
+    "largest": 0.17669188184376156
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.06377845514855737,
+    "translation_mm": 0.5900904728414981,
+    "rotation_deg_90": 0.11828545086885041,
+    "translation_mm_90": 1.1024149609994542,
+    "smallest": 0.013191155037988426,
+    "largest": 0.17749945873166023
+   },
+   "Kronecker": {
+    "rotation_deg": 0.06408620871342643,
+    "translation_mm": 0.5911031291133546,
+    "rotation_deg_90": 0.11868648485233345,
+    "translation_mm_90": 1.1042832605250206,
+    "smallest": 0.013099438856695214,
+    "largest": 0.17680858555308587
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.8327740715566698,
+    "translation_mm": 0.8327740715566698,
+    "rotation_deg_90": 0.9242951659529898,
+    "translation_mm_90": 0.9242951659529898,
+    "smallest": 0.601548516888215,
+    "largest": 0.9977484625962337
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.12793434252868882,
+    "translation_mm": 0.5194050591106064,
+    "rotation_deg_90": 0.27485942362212784,
+    "translation_mm_90": 0.8992099155983722,
+    "smallest": 0.006494377680619252,
+    "largest": 0.44329661618583527
+   },
+   "pixel error left": {
+    "rotation_deg": 0.5903943949771591,
+    "translation_mm": 0.5903943949771591,
+    "rotation_deg_90": 0.6962900604596716,
+    "translation_mm_90": 0.6962900604596716,
+    "smallest": 0.4304147131929576,
+    "largest": 0.7628197370732832
+   }
+  },
+  "0.3 px, robot x4.0": {
+   "pixel_noise": 0.3,
+   "robot_scale": 4.0,
+   "Tsai-Lenz": {
+    "rotation_deg": 0.09607743012080633,
+    "translation_mm": 0.6516335711925096,
+    "rotation_deg_90": 0.1739332372465077,
+    "translation_mm_90": 1.240762678093319,
+    "smallest": 0.017805606144189853,
+    "largest": 0.26554659293782107
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.09487738902421297,
+    "translation_mm": 0.6570686662532076,
+    "rotation_deg_90": 0.17252996041013088,
+    "translation_mm_90": 1.2420287148813987,
+    "smallest": 0.018001282722109588,
+    "largest": 0.2650824159990338
+   },
+   "Kronecker": {
+    "rotation_deg": 0.09525237447912606,
+    "translation_mm": 0.6576858203329046,
+    "rotation_deg_90": 0.17364943861182028,
+    "translation_mm_90": 1.2413499275391298,
+    "smallest": 0.017686786874054776,
+    "largest": 0.26450877659052974
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.83224680177058,
+    "translation_mm": 0.83224680177058,
+    "rotation_deg_90": 0.9245943409140174,
+    "translation_mm_90": 0.9245943409140174,
+    "smallest": 0.6013906758432659,
+    "largest": 0.997703981453641
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.49898746865019444,
+    "translation_mm": 2.045319471006826,
+    "rotation_deg_90": 1.089028208299374,
+    "translation_mm_90": 3.6120835984253254,
+    "smallest": 0.017102226052354598,
+    "largest": 1.8335739945666742
+   },
+   "pixel error left": {
+    "rotation_deg": 2.0548179017298134,
+    "translation_mm": 2.0548179017298134,
+    "rotation_deg_90": 2.499362162284322,
+    "translation_mm_90": 2.499362162284322,
+    "smallest": 1.2697548748104088,
+    "largest": 2.823867512322108
+   }
+  },
+  "1.0 px, robot x0.0": {
+   "pixel_noise": 1.0,
+   "robot_scale": 0.0,
+   "Tsai-Lenz": {
+    "rotation_deg": 0.19826622595026916,
+    "translation_mm": 1.9378257909736623,
+    "rotation_deg_90": 0.3621019960352551,
+    "translation_mm_90": 3.707398167652691,
+    "smallest": 0.03131398181873932,
+    "largest": 0.5824285193065774
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.19590772906150197,
+    "translation_mm": 1.933208255532267,
+    "rotation_deg_90": 0.36082033811899805,
+    "translation_mm_90": 3.699302818490558,
+    "smallest": 0.031173671995986234,
+    "largest": 0.584772203005207
+   },
+   "Kronecker": {
+    "rotation_deg": 0.1973243462757217,
+    "translation_mm": 1.9353757941641376,
+    "rotation_deg_90": 0.3621616280428714,
+    "translation_mm_90": 3.7006581449656895,
+    "smallest": 0.032431699369197174,
+    "largest": 0.5825159317414844
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.8328994268733119,
+    "translation_mm": 0.8328994268733119,
+    "rotation_deg_90": 0.9241948259794278,
+    "translation_mm_90": 0.9241948259794278,
+    "smallest": 0.6016021488061949,
+    "largest": 0.997633653109375
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.044650517332189624,
+    "translation_mm": 0.17178387106415843,
+    "rotation_deg_90": 0.08711880545619854,
+    "translation_mm_90": 0.2979209550716549,
+    "smallest": 0.0059979429749155355,
+    "largest": 0.14929407056400665
+   },
+   "pixel error left": {
+    "rotation_deg": 0.9954490305323813,
+    "translation_mm": 0.9954490305323813,
+    "rotation_deg_90": 1.0215214225572185,
+    "translation_mm_90": 1.0215214225572185,
+    "smallest": 0.9192922122382332,
+    "largest": 1.0529159627389422
+   }
+  },
+  "1.0 px, robot x0.25": {
+   "pixel_noise": 1.0,
+   "robot_scale": 0.25,
+   "Tsai-Lenz": {
+    "rotation_deg": 0.19834949764541981,
+    "translation_mm": 1.9265773997457298,
+    "rotation_deg_90": 0.3638597590359831,
+    "translation_mm_90": 3.7089430621029393,
+    "smallest": 0.035121639046934265,
+    "largest": 0.5818652424094058
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.1960683104900042,
+    "translation_mm": 1.9328900898130317,
+    "rotation_deg_90": 0.3629287610349086,
+    "translation_mm_90": 3.6952924803687135,
+    "smallest": 0.03346001139926943,
+    "largest": 0.5842260518016964
+   },
+   "Kronecker": {
+    "rotation_deg": 0.19814844753306493,
+    "translation_mm": 1.9341971717317605,
+    "rotation_deg_90": 0.36423631122866956,
+    "translation_mm_90": 3.6968805132733986,
+    "smallest": 0.03462657834071207,
+    "largest": 0.5819635388790204
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.8328816477478203,
+    "translation_mm": 0.8328816477478203,
+    "rotation_deg_90": 0.9242199397360371,
+    "translation_mm_90": 0.9242199397360371,
+    "smallest": 0.6015886934344845,
+    "largest": 0.9976675567176623
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.05187919202644077,
+    "translation_mm": 0.2125777482578364,
+    "rotation_deg_90": 0.11292143634731983,
+    "translation_mm_90": 0.36598493748800587,
+    "smallest": 0.008543458545958194,
+    "largest": 0.2183855644279263
+   },
+   "pixel error left": {
+    "rotation_deg": 1.0040255635443243,
+    "translation_mm": 1.0040255635443243,
+    "rotation_deg_90": 1.0299494573789012,
+    "translation_mm_90": 1.0299494573789012,
+    "smallest": 0.9288114289332383,
+    "largest": 1.058229710051462
+   }
+  },
+  "1.0 px, robot x1.0": {
+   "pixel_noise": 1.0,
+   "robot_scale": 1.0,
+   "Tsai-Lenz": {
+    "rotation_deg": 0.1992685948360941,
+    "translation_mm": 1.9194299079717814,
+    "rotation_deg_90": 0.36888275596339165,
+    "translation_mm_90": 3.736192013559593,
+    "smallest": 0.0443510220662174,
+    "largest": 0.5808164148693222
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.19849801677545653,
+    "translation_mm": 1.924827433579848,
+    "rotation_deg_90": 0.3665656477256224,
+    "translation_mm_90": 3.7136434513030645,
+    "smallest": 0.042094899450784616,
+    "largest": 0.5832199425694042
+   },
+   "Kronecker": {
+    "rotation_deg": 0.19883871386314755,
+    "translation_mm": 1.920024971432297,
+    "rotation_deg_90": 0.36986766497410306,
+    "translation_mm_90": 3.729027082048789,
+    "smallest": 0.04306520602741125,
+    "largest": 0.5809459814110723
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.8327740715566698,
+    "translation_mm": 0.8327740715566698,
+    "rotation_deg_90": 0.9242951659529898,
+    "translation_mm_90": 0.9242951659529898,
+    "smallest": 0.601548516888215,
+    "largest": 0.9977484625962337
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.1329140123103446,
+    "translation_mm": 0.5332786819131632,
+    "rotation_deg_90": 0.2828833893636449,
+    "translation_mm_90": 0.9260500444689486,
+    "smallest": 0.021460129168771613,
+    "largest": 0.47757572482015176
+   },
+   "pixel error left": {
+    "rotation_deg": 1.1237874294312324,
+    "translation_mm": 1.1237874294312324,
+    "rotation_deg_90": 1.1829104444985301,
+    "translation_mm_90": 1.1829104444985301,
+    "smallest": 1.0240302063231068,
+    "largest": 1.2237497542358167
+   }
+  },
+  "1.0 px, robot x4.0": {
+   "pixel_noise": 1.0,
+   "robot_scale": 4.0,
+   "Tsai-Lenz": {
+    "rotation_deg": 0.21407590986440783,
+    "translation_mm": 1.9788026440000546,
+    "rotation_deg_90": 0.4022169238552105,
+    "translation_mm_90": 3.7357860833938505,
+    "smallest": 0.03996087883624858,
+    "largest": 0.5862376999284261
+   },
+   "Park-Martin": {
+    "rotation_deg": 0.21311728854850573,
+    "translation_mm": 1.9762030602869625,
+    "rotation_deg_90": 0.39926080148941584,
+    "translation_mm_90": 3.7202010268738204,
+    "smallest": 0.03356496908598192,
+    "largest": 0.5886874517897251
+   },
+   "Kronecker": {
+    "rotation_deg": 0.21370582601497984,
+    "translation_mm": 1.97915005469922,
+    "rotation_deg_90": 0.40086743591525165,
+    "translation_mm_90": 3.7279679955118743,
+    "smallest": 0.03905545735225017,
+    "largest": 0.5864779484620583
+   },
+   "spread of the rotation axes": {
+    "rotation_deg": 0.83224680177058,
+    "translation_mm": 0.83224680177058,
+    "rotation_deg_90": 0.9245943409140174,
+    "translation_mm_90": 0.9245943409140174,
+    "smallest": 0.6013906758432659,
+    "largest": 0.997703981453641
+   },
+   "Park-Martin, refined on the pixels": {
+    "rotation_deg": 0.5104952193812842,
+    "translation_mm": 2.073219007042323,
+    "rotation_deg_90": 1.104664944679448,
+    "translation_mm_90": 3.5835197179324805,
+    "smallest": 0.021769507362881902,
+    "largest": 1.7990643246213731
+   },
+   "pixel error left": {
+    "rotation_deg": 2.2660975237494627,
+    "translation_mm": 2.2660975237494627,
+    "rotation_deg_90": 2.6909497994025178,
+    "translation_mm_90": 2.6909497994025178,
+    "smallest": 1.5913308490084876,
+    "largest": 2.9789169938320894
+   }
+  }
+ },
+ "against_opencv": {
+  "Tsai-Lenz": {
+   "largest_rotation_difference_deg": 0.011790945492408033,
+   "largest_translation_difference_mm": 0.10561389363795501,
+   "median_translation_difference_mm": 0.01917309070543318
+  },
+  "Park-Martin": {
+   "largest_rotation_difference_deg": 1.1774252950576296e-13,
+   "largest_translation_difference_mm": 2.376003827132279e-12,
+   "median_translation_difference_mm": 2.829181936020285e-13
+  }
+ },
+ "minutes": 5.607132085164388
+}
