@@ -8,6 +8,18 @@ from handeye import se3, solve, world
 EXACT = dict(pixel_noise=0.0, robot_rotation=0.0, robot_translation=0.0)
 
 
+def exact_session(seed, **setting):
+    """A session with no noise, in which the target's poses in the camera come straight from the truth.
+
+    A session normally works those poses out from the pixels with OpenCV's pose solver, which stops at a tolerance
+    of its own that differs from one machine to another. A test of what the calibration solvers do with exact
+    input should not depend on that.
+    """
+    made = world.session(np.random.default_rng(seed), **{**EXACT, **setting})
+    made["camera"] = [se3.inverse(g @ made["X"]) @ made["Z"] for g in made["gripper"]]
+    return made
+
+
 class Motions(unittest.TestCase):
     def test_rotation_vectors_there_and_back(self):
         rng = np.random.default_rng(0)
@@ -52,14 +64,14 @@ class Motions(unittest.TestCase):
 class Solving(unittest.TestCase):
     def test_every_method_is_exact_on_exact_data(self):
         for seed in range(5):
-            made = world.session(np.random.default_rng(seed), stations=3 + 2 * seed, **EXACT)
+            made = exact_session(seed, stations=3 + 2 * seed)
             for name in solve.METHODS:
                 rotation, shift = world.errors(solve.calibrate(made["gripper"], made["camera"], name, strict=False), made["X"])
                 self.assertLess(rotation, 1e-6, name)
                 self.assertLess(shift, 1e-5, name)
 
     def test_the_motions_satisfy_the_equation_they_are_named_for(self):
-        made = world.session(np.random.default_rng(0), stations=5, **EXACT)
+        made = exact_session(0, stations=5)
         A, B = solve.relative(made["gripper"], made["camera"])
         self.assertEqual(len(A), 10)                                                       # every two of five stations
         for a, b in zip(A, B):
@@ -98,13 +110,13 @@ class Solving(unittest.TestCase):
         self.assertRaises(KeyError, solve.calibrate, made["gripper"], made["camera"], "no such method")
 
     def test_turning_about_one_axis_is_refused_and_does_not_crash_when_forced(self):
-        made = world.session(np.random.default_rng(4), one_axis=True, **EXACT)
+        made = exact_session(4, one_axis=True)
         A, _ = solve.relative(made["gripper"], made["camera"])
         self.assertLess(solve.axes_spread(A), 1e-6)
         self.assertRaises(ValueError, solve.calibrate, made["gripper"], made["camera"])
         for name in solve.METHODS:
             self.assertTrue(np.isfinite(solve.calibrate(made["gripper"], made["camera"], name, strict=False)).all())
-        varied = world.session(np.random.default_rng(4), **EXACT)
+        varied = exact_session(4)
         self.assertGreater(solve.axes_spread(solve.relative(varied["gripper"], varied["camera"])[0]), 0.5)
         noisy = world.session(np.random.default_rng(4), one_axis=True)                     # real measurements blur the axis a little
         self.assertRaises(ValueError, solve.calibrate, noisy["gripper"], noisy["camera"])
@@ -161,7 +173,7 @@ class Sessions(unittest.TestCase):
         made = world.session(np.random.default_rng(8), stations=7, **EXACT)
         self.assertEqual((len(made["gripper"]), len(made["camera"]), len(made["pixels"]), made["points"].shape), (7, 7, 7, (35, 3)))
         for g, c in zip(made["gripper"], made["camera"]):
-            np.testing.assert_allclose(g @ made["X"] @ c, made["Z"], atol=1e-6)            # the target never moves
+            np.testing.assert_allclose(g @ made["X"] @ c, made["Z"], atol=1e-5)            # the target never moves (to the pose solver's tolerance)
         self.assertEqual(world.errors(made["X"], made["X"]), (0.0, 0.0))
 
     def test_the_target_stays_in_view(self):
